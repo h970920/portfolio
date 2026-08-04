@@ -1,13 +1,14 @@
 const bootLines = [
-    '[ OK ] Initializing security operations portfolio...',
-    '[ OK ] Loading FortiGate / SSL VPN case files...',
-    '[ OK ] Loading AI packet traffic reviewer demo...',
-    '[ OK ] Mounting Linux recovery notes...',
-    '[ OK ] Indexing GitBook and Paycoin contents...',
-    '[ OK ] Verifying resume profile: HONG SEONGWON',
+    '[ OK ] Initializing endpoint security technical support portfolio...',
+    '[ OK ] Loading ASM / ALYac / PMS support cases...',
+    '[ OK ] Mounting Linux / MariaDB migration runbooks...',
+    '[ OK ] Validating ASM6 Kubernetes deployment notes...',
+    '[ OK ] Connecting ESTsecurity partner training portal...',
+    '[ OK ] Indexing FortiGate and AI automation projects...',
+    '[ OK ] Verifying profile: HONG SEONGWON',
     '',
     '  >> Welcome, HONG SEONGWON',
-    '  >> Portfolio Console v2026 ready',
+    '  >> Endpoint Security Portfolio Console v2026 ready',
     '',
 ];
 const bootEl = document.getElementById('bootText');
@@ -45,17 +46,17 @@ setInterval(() => {
 }, 1000);
 document.getElementById('clock').textContent = nowKst();
 const logs = [
-    'fw01: policy check complete — SSL VPN group access matrix indexed',
-    'linux: xfs_repair note mounted — PowerEdge R450 recovery case verified',
-    'gitbook: card.payprotocol.io / help.payprotocol.io ownership verified',
-    'youtube: Paycoin channel contents indexed — shorts & 16:9 videos',
-    'ai-lab: AI asset management dashboard deployed — csv import and risk scoring enabled',
-    'firewall-reviewer: policy risk scan deployed — any rules and risky ports flagged',
-    'packet-reviewer: pcap demo deployed — dns/http/tls flow and ioc candidates analyzed',
-    'runbook: FortiGate VPN account guide loaded — MFA required',
-    'drm: document security workflow indexed — export approval process found',
-    'lb: safe.payprotocol.io VIP + SSL offloading case available',
-    'isms: endpoint and workplace security guide mapped',
+    'asm: service and database health checks indexed',
+    'mariadb: backup / restore / migration workflow verified',
+    'fileset: closed-network manual update procedure mounted',
+    'asm6: kubernetes pods and salt state validation notes loaded',
+    'support: application and server logs mapped to troubleshooting flow',
+    'sql: custom software inventory and SIEM reporting queries indexed',
+    'training: ESTsecurity partner engineer Notion portal connected',
+    'alyac-linux: ransomware decoy incident workflow documented',
+    'fw01: FortiGate policy and SSL VPN cases retained',
+    'ai-lab: security operations prototypes deployed',
+    'runbook: repeat support cases converted to reusable guides',
 ];
 const liveLogs = document.getElementById('liveLogs');
 let li = 0;
@@ -71,6 +72,51 @@ for (let i = 0; i < 4; i++) pushLog();
 setInterval(pushLog, 1700);
 const projects = [
     {
+        id: 'CASE-019',
+        title: 'ESTsecurity Partner Engineer Training Portal',
+        cat: ['security', 'ops', 'content'],
+        period: '2026',
+        severity: 'HIGH',
+        tools: ['Notion', 'ASM', 'ALYac', 'PMS', 'IA', 'EDR', 'Technical Enablement'],
+        summary:
+            '파트너 엔지니어가 EP 제품의 구축·운영·점검·장애 대응 자료를 한곳에서 확인할 수 있도록 외부 공유용 Notion 기술교육 페이지를 구성하고 제품별 가이드와 교육 흐름을 체계화했습니다.',
+        impact: '반복 문의와 자료 탐색 시간을 줄이고, 파트너 엔지니어가 현장에서 동일한 기준으로 구축·점검·장애 대응을 수행할 수 있는 셀프서비스형 기술지원 포털 구축',
+        demo: 'https://est-tech.notion.site/EST-SECURITY-386fe935d7a78059aecafce8bc5c430b?pvs=74',
+    },
+    {
+        id: 'CASE-018',
+        title: 'ASM Linux DB Migration & Closed-Network Operations',
+        cat: ['linux', 'security', 'ops'],
+        period: '2026',
+        severity: 'CRITICAL',
+        tools: ['ASM', 'Rocky Linux', 'MariaDB', 'Backup / Restore', 'Fileset', 'Offline Network'],
+        summary:
+            'ASM 서버의 OS 재구축과 DB 이관을 위해 MariaDB 백업·복원, 파일셋 반입, 설정 파일 검증, 서비스 기동 순서와 사후 점검 절차를 실습하고 가이드로 정리했습니다.',
+        impact: '폐쇄망과 OS 전환 환경에서도 데이터 정합성과 서비스 연속성을 확인할 수 있도록 작업 전 백업부터 DB 복원·SERVER_KEY 확인·클라이언트 통신 검증까지 표준 절차화',
+    },
+    {
+        id: 'CASE-017',
+        title: 'ASM6 Kubernetes Deployment Validation',
+        cat: ['linux', 'security', 'ops'],
+        period: '2026',
+        severity: 'HIGH',
+        tools: ['ASM6', 'Kubernetes', 'K3s', 'Salt', 'MariaDB', 'Swagger', 'Rocky Linux 9'],
+        summary:
+            'Rocky Linux 기반 ASM6 단일 서버를 구축하고 Pod·Service·MariaDB·스케줄러·클라이언트 업데이터 상태를 검증했습니다. 설치 과정에서 발생한 bootstrap, 버전 불일치, 파일서버 경로 이슈를 재현하고 점검 흐름을 정리했습니다.',
+        impact: '신규 아키텍처의 설치 성공 여부를 화면 확인에만 의존하지 않고 Kubernetes 리소스·Salt state·DB 데이터·업데이트 로그로 교차 검증하는 기술지원 체크리스트 구축',
+    },
+    {
+        id: 'CASE-016',
+        title: 'EP Technical Support & Custom SQL Reporting',
+        cat: ['security', 'ops'],
+        period: '2026',
+        severity: 'HIGH',
+        tools: ['ASM', 'PMS', 'MariaDB', 'SQL', 'SIEM View', 'Log Analysis'],
+        summary:
+            '제품 설치·통신·업데이트·정책 적용 이슈를 로그와 DB 구조를 기준으로 분석하고, 고객 요구에 맞춘 소프트웨어 설치 현황·사용자 자산 정보·SIEM 연동용 사용자 정의 SQL을 작성했습니다.',
+        impact: '단순 증상 대응을 넘어 조회 컬럼·검색 조건·탐지 이력 유무를 반영한 재사용 가능한 쿼리와 점검 절차로 기술지원 품질과 응답 일관성 향상',
+    },
+    {
         id: 'CASE-015',
         title: 'AI Packet Traffic Risk Reviewer',
         cat: ['network', 'security', 'ops'],
@@ -82,7 +128,6 @@ const projects = [
         impact: '민감한 PCAP 파일은 외부 서버에 업로드하지 않도록 로컬 Windows 분석 버전과 샘플 데이터 기반 Streamlit 웹 데모 버전을 분리 설계한 보안 운영 자동화 프로젝트',
         demo: 'https://ai-packet-traffic-risk-reviewer.streamlit.app/',
         code: 'https://github.com/h970920/ai-packet-traffic-risk-reviewer',
-        pdf: './pdf/AI_Packet_Traffic_Risk_Reviewer_Runbook.pdf',
     },
     {
         id: 'CASE-014',
@@ -94,7 +139,7 @@ const projects = [
         summary:
             '이화산업 WMS QR코드 파레트 자산관리 시스템은 창고 내 파레트와 자산을 QR코드 기반으로 등록·조회·관리하고, 입고·보관·출고 흐름에 맞춰 위치와 상태를 추적할 수 있도록 구현한 현장형 업무 자동화 웹앱입니다.',
         impact: 'WMS 운영 화면, QR 기반 식별 구조, 파레트·자산 데이터 모델, 입출고 상태 관리 흐름을 설계하고 Vercel을 통해 배포한 AI-assisted 프로토타이핑 프로젝트',
-        demo: 'https://ewha-9848qldz6-h970920s-projects.vercel.app',
+        demo: 'https://ewha-wms-ver-02.vercel.app/',
         pdf: './pdf/AI_WMS_QR_Asset_Management_System_Runbook.pdf',
     },
     {
@@ -246,6 +291,14 @@ const projects = [
     },
 ];
 const runbooks = {
+    'ESTsecurity EP 기술지원': [
+        'ESTsecurity Partner Engineer Training Portal',
+        'ASM Linux DB 이관 및 폐쇄망 구축 가이드',
+        'ASM6 Kubernetes 신규 구축·검증 가이드',
+        'ASM 서버 IP 변경 및 통신 점검 가이드',
+        '알약 for Linux 랜섬웨어 기능 실습 가이드',
+        '사용자 정의 보고서·SIEM SQL 작성 사례',
+    ],
     'AI LAB Runbooks': [
         'AI Packet Traffic Risk Reviewer Runbook',
         'AI Firewall Policy Risk Reviewer Runbook',
@@ -296,35 +349,46 @@ const runbooks = {
 };
 const skills = [
     [
-        'Packet Traffic Risk Review',
-        'PCAP/PCAPNG 기반 DNS·HTTP·TLS 흐름 분석, IOC 후보 추출, FortiGate·Zeek 로그 상관분석, AI 스타일 위험 리포트 생성',
-        93,
+        'Endpoint Security Technical Support',
+        'ASM·ALYac·PMS·IA·EDR 구축·운영 지원, 로그·통신·서비스·정책 상태 기반 장애 분석과 고객·파트너 커뮤니케이션',
+        94,
     ],
     [
-        'Firewall Policy Risk Review',
-        'FortiGate 정책 CSV 분석, ANY 정책·위험 포트·과도한 허용 정책 탐지, 리스크 스코어링 대시보드 제작',
-        91,
+        'ASM Server / Database Operations',
+        'Windows·Rocky Linux ASM 설치, MariaDB 백업·복원·DB 이관, 파일셋 업데이트, IP·포트·인증서 변경과 사후 검증',
+        92,
     ],
-    ['FortiGate / Firewall', '방화벽 정책, VIP, NAT, SSL VPN, 로드밸런싱, 정책 우선순위 기반 트래픽 분석', 90],
-    ['Linux Server', 'Rocky Linux, XFS 복구, SSH 보안설정, 계정·권한·로그 기준 설정', 76],
-    ['Endpoint Security', 'EPP/ESP/DRM/S1ESP, 문서보안, 매체승인, 파일반출, 출력 워터마크', 82],
-    ['Google Workspace / IAM', '계정 생성·회수·권한변경, 2단계 인증, 메일 백업·복원, 라이선스 정비', 78],
-    ['IT Operations', '신규 PC 세팅, OA 장애 대응, 그룹웨어, 회의실/근태/업무시스템 개선', 84],
     [
-        'GitBook / Contents',
-        'PayProtocol Card·Help Center GitBook 구축, Paycoin YouTube 채널 운영, 쇼츠·16:9 영상 제작',
-        86,
+        'Linux / MariaDB Troubleshooting',
+        'Rocky Linux 서비스·프로세스·디스크·로그 점검, MariaDB 조회·복구, 설정 파일과 네트워크 통신을 연결한 원인 분석',
+        90,
     ],
-    ['Documentation / AI', 'Notion, GitBook, Canva, ChatGPT, Claude 기반 운영 매뉴얼·웹 포트폴리오 제작', 92],
     [
-        'AI Asset Management',
-        'CSV 기반 IT 자산 데이터 업로드, 자산 유형 자동 분류, 리스크 등급 산정, 대시보드 시각화 프로토타입 제작',
-        88,
+        'ASM6 / Kubernetes Validation',
+        'K3s·Kubernetes Pod/Service, Salt schedule·state, MariaDB 데이터와 업데이터 로그를 활용한 신규 아키텍처 설치 검증',
+        84,
+    ],
+    [
+        'SQL Reporting / SIEM Integration',
+        '사용자·자산·설치 소프트웨어·악성코드 이력 조회, 검색 조건과 탐지 유무를 반영한 MariaDB 사용자 정의 보고서·View 작성',
+        89,
+    ],
+    [
+        'Technical Training / Documentation',
+        '파트너 엔지니어 교육, Notion 기술교육 포털, 폐쇄망 구축·DB 이관·점검·로그 수집 Runbook과 고객 회신 템플릿 제작',
+        94,
+    ],
+    ['FortiGate / Firewall', '방화벽 정책, VIP, NAT, SSL VPN, 로드밸런싱, 정책 우선순위 기반 트래픽 분석', 88],
+    ['Endpoint / IT Operations', 'EPP·DRM 보안솔루션, Google Workspace, 계정·권한·IT 자산과 사용자 지원 운영', 84],
+    [
+        'AI-assisted Prototyping',
+        'ChatGPT·Claude·Python·Streamlit·HTML을 활용한 보안 운영 자동화 도구, WMS·자산관리 웹앱과 문서 산출물 제작',
+        90,
     ],
 ];
 
 const linkMap = {
-    'AI Packet Traffic Risk Reviewer Runbook': './pdf/AI_Packet_Traffic_Risk_Reviewer_Runbook.pdf',
+    'ESTsecurity Partner Engineer Training Portal': 'https://est-tech.notion.site/EST-SECURITY-386fe935d7a78059aecafce8bc5c430b?pvs=74',
     'AI Firewall Policy Risk Reviewer Runbook': './pdf/AI_Firewall_Policy_Risk_Reviewer_Runbook.pdf',
     'AI-Powered IT Asset Management System Runbook': './pdf/AI_Powered_IT_Asset_Management_System_Runbook.pdf',
     'AI WMS QR Asset Management System Runbook': './pdf/AI_WMS_QR_Asset_Management_System_Runbook.pdf',
