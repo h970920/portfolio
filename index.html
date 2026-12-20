@@ -14,6 +14,7 @@
 .section{padding-block:clamp(45px,7vw,78px);border-top:1px solid var(--line)}.proof{border-top:2px solid var(--ink)}.proof article,.timeline article{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:25px 0;border-bottom:1px solid var(--line)}.proof-no{font-size:1.45rem}.proof h3{margin:.3em 0 .45em}.proof article p:not(.proof-org),.section-note,.lab p,.case-body,.timeline li{color:var(--soft);max-width:760px}.text-link,.evidence{display:inline-block;margin-top:11px;color:var(--accent);font-size:.88rem;font-weight:680}.timeline article{grid-template-columns:155px minmax(0,1fr)}.role{font-weight:650;color:var(--accent);margin:.4em 0}.timeline ul{padding-left:1.15em;margin:.45em 0 0}.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 25px}.certs li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-weight:670}.certs time{font:700 .8rem var(--mono);align-self:center;color:var(--accent)}
 .case-zone{background:#e8eee8}.lab{padding:20px 22px;border-left:4px solid var(--accent);background:#f5f8f5;margin:25px 0}.lab h3{margin:.4em 0}.filter-row,.filters{display:flex;gap:7px;flex-wrap:wrap}.filter-row{justify-content:space-between;gap:12px}.filters button,.search input{background:#f5f8f5;border:1px solid #a4b7ac;padding:7px 11px;min-height:44px}.filters button[aria-pressed=true]{color:#fff;background:var(--accent)}.result{font-size:.86rem;margin:13px 0;color:var(--soft)}.project-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #a4b7ac;column-gap:22px;align-items:start}.project{min-width:0;border-bottom:1px solid #a4b7ac}.project summary{position:relative;display:grid;gap:4px;padding:13px 26px 13px 0;cursor:pointer;list-style:none}.project summary::-webkit-details-marker{display:none}.project summary::after{position:absolute;right:5px;top:16px;content:"+";color:var(--accent);font:700 1.1rem var(--mono)}.project details[open] summary::after{content:"−"}.case-title{font-weight:740;overflow-wrap:anywhere}.case-tags{color:var(--soft);font-size:.8rem}.case-body{padding:2px 22px 17px 0;font-size:.91rem}.case-impact{margin-top:9px}.case-body a{margin-right:12px}.footer{background:var(--ink);color:#fff;padding:50px 0}.footer .eyebrow{color:#a5dbbc}.footer h2{margin-bottom:.25em}.footnote{margin-top:30px;color:#cedbd3;font-size:.85rem}
 @media(max-width:680px){.wrap{width:calc(100% - 36px)}.nav nav{gap:12px}.nav nav a{font-size:.78rem}.nav nav a:last-child{display:none}.hero{grid-template-columns:1fr;gap:24px;padding-top:39px}.hero h1{font-size:clamp(3.6rem,13vw,5.5rem)}.profile{display:grid;grid-template-columns:75px 1fr;max-width:300px;align-items:center;box-shadow:5px 5px 0 #cfdcd3}.profile img{aspect-ratio:1/1}.profile-copy{padding:4px 11px}.proof article{grid-template-columns:33px minmax(0,1fr);gap:8px}.proof-no{font-size:1rem}.timeline article,.certs,.project-grid{grid-template-columns:1fr}.timeline article{gap:6px}.search,.search input{width:100%}}
+.proof-follow{margin-top:.65em}.timeline li+li{margin-top:.35em}
 </style>
 <script defer src="./assets/js/projects.js"></script>
 <script defer src="./assets/js/main.js"></script>
@@ -29,7 +30,7 @@
 <div class="hero-copy">
 <p class="eyebrow"><span class="signal" aria-hidden="true"></span> INFORMATION SECURITY · IT INFRASTRUCTURE</p>
 <h1 id="hero-title">홍성원<span>정보보호 운영 &amp;<br>인프라 엔지니어</span></h1>
-<p class="intro">금융사에서 방화벽과 접근권한을 운영했고, 보안 제품사에서 폐쇄망 구축과 장애를 지원했습니다. 지금은 방산 기업에서 망분리 전환부터 보안 점검 증빙까지 맡고 있습니다.</p>
+<p class="intro">금융사에서 방화벽과 접근권한을 운영했고, 보안 제품사에서 폐쇄망 구축과 장애를 지원했습니다. 지금은 디지트론에서 3개 사업장의 방산 보안 수검에 대응하고, 망분리 도입·안정화와 보안 로그 점검 체계를 운영합니다.</p>
 <div class="actions"><a class="button primary" href="#highlights">대표 실무 3건 <span aria-hidden="true">↓</span></a><a class="button" href="#career">경력·자격 보기</a></div>
 </div>
 <aside class="profile" aria-label="현재 역할">
@@ -39,13 +40,16 @@
 </section>
 <section class="wrap section highlights" id="highlights"><p class="eyebrow">01 / SELECTED EXPERIENCE</p><h2>맡은 일과 남긴 결과</h2>
 <div class="proof">
-<article><span class="proof-no">01</span><div><p class="proof-org">디지트론 / 방산 보안 운영</p><h3>망분리 전환과 보안 점검 대응</h3><p>업무망·외부망 전환에 맞춰 방화벽·망연계 정책을 점검하고, 사용자 교육과 업무 접속 안내를 진행했습니다. 국정원 보안 컨설팅·점검 대응에 필요한 망분리 구성과 방화벽 운영 증빙을 정리했습니다.</p><span class="evidence">산출물 · 네트워크 구성도, 운영 증빙, 사용자 가이드</span></div></article>
+<article><span class="proof-no">01</span><div><p class="proof-org">디지트론 / 방산 보안 운영</p><h3>3개 사업장 방산 보안 수검 대응</h3><p>판교 본사·판교 연구소·구미사업장을 대상으로 국정원 방산보안 컨설팅에 대응하고, LIG·방위사업청·방첩본부 보안 실태조사 및 심사 수검에 대응했습니다.</p><p class="proof-follow">망분리 도입·안정화 이후에는 솔루션별 로그 검토부터 특이점 확인·조치·결과 확인까지 이어지는 절차를 정립해 운영하고 있습니다.</p><span class="evidence">담당 범위 · 수검 자료 준비, 보안 정책 운영, 특이점 조치</span></div></article>
 <article><span class="proof-no">02</span><div><p class="proof-org">이스트시큐리티 / 엔드포인트 기술지원</p><h3>폐쇄망에서도 재현 가능한 ASM 점검</h3><p>Rocky Linux에서 MariaDB 백업·복원과 폐쇄망 업데이트를 검증했습니다. ASM6는 Kubernetes 리소스, DB, 클라이언트 업데이트 로그를 함께 확인해 기동 여부만으로 놓칠 수 있는 문제를 구분했습니다.</p><a class="text-link" href="#CASE-017" data-case="CASE-017">ASM6 검증 사례 보기 ↘</a></div></article>
 <article><span class="proof-no">03</span><div><p class="proof-org">페이프로토콜 · 다날핀테크 / 금융 IT</p><h3>방화벽 정책 운영에서 사옥 이전까지</h3><p>FortiGate·SSL VPN·NAT 정책과 ISMS 기반 접근권한을 운영했습니다. 사옥 이전에서는 네트워크와 보안 인프라 전환 및 안정화를 담당했습니다.</p><span class="evidence">운영 범위 · 방화벽, 접근권한, 사옥 이전</span></div></article>
 </div></section>
 <section class="wrap section" id="career"><p class="eyebrow">02 / EXPERIENCE</p><h2>경력</h2>
 <div class="timeline">
-<article><div class="date">2026.10 – 현재</div><div><h3>디지트론</h3><p class="role">인사총무팀 대리 · IT 인프라 및 정보보호 운영</p><ul><li>업무망·외부망 분리 전환과 방화벽·망연계 정책 운영</li><li>NAC·DLP·DRM·백신 운영, 부서별 사용 가이드와 보안 교육 지원</li><li>국정원 보안 컨설팅·점검 대응, 방산 보안 실태조사 대비 망분리·방화벽 운영 증빙 정리</li><li>월간 보안 로그 검토를 위한 오프라인 도구 프로토타입 제작</li></ul></div></article>
+<article><div class="date">2026.10 – 현재</div><div><h3>디지트론</h3><p class="role">인사총무팀 대리 · IT 인프라 및 정보보호 운영</p><ul><li><strong>방산 보안 수검</strong> · 입사 초기 판교 본사·판교 연구소·구미사업장 3개 사업장 수검 대응. 국정원 방산보안 컨설팅, LIG 보안 실태조사, 방위사업청·방첩본부 보안 실태조사 및 심사 대응</li>
+<li><strong>망분리</strong> · 업무망·외부망 분리 도입 및 전환 후 안정화. KCDS 망연계와 휴네시온 메일연계·자료연계 운영</li>
+<li><strong>솔루션 도입·운영</strong> · 스팸아웃, 그룹웨어, DLP, 백신, DRM, AXGATE 방화벽, NAC 등</li>
+<li><strong>보안 로그 점검</strong> · 솔루션별 로그 모니터링과 특이점 확인·조치·결과 확인 절차를 정립해 운영</li></ul></div></article>
 <article><div class="date">2026.06 – 2026.10</div><div><h3>이스트시큐리티</h3><p class="role">B2B본부 EP기술지원팀 대리 · 엔드포인트 보안 제품 기술지원</p><ul><li>ASM·알약·PMS·IA·EDR 구축·운영 지원 및 로그·통신 기반 장애 분석</li><li>Windows·Rocky Linux 환경 구축, MariaDB 백업·복원·이관, 폐쇄망 파일셋 업데이트 지원</li><li>ASM6 Kubernetes 환경 설치·업데이트 검증, 파트너 엔지니어 교육 및 실습 가이드 제작</li></ul></div></article>
 <article><div class="date">2025.07 – 2026.03</div><div><h3>다날핀테크</h3><p class="role">정보보호팀 / 인사총무팀 · IT 운영 및 정보보호</p><ul><li>IT 자산·계정·라이선스 운영과 ISMS 기반 접근권한 관리</li><li>사옥 이전에 따른 네트워크·보안 인프라 이전 및 안정화</li></ul></div></article>
 <article><div class="date">2024.04 – 2025.07</div><div><h3>페이프로토콜</h3><p class="role">정보보호팀 · 네트워크 및 엔드포인트 보안</p><ul><li>FortiGate 방화벽, SSL VPN, NAT·로드밸런싱 정책 운영</li><li>Linux 서버와 EPP·DRM 장애 대응, 운영 매뉴얼 작성</li></ul></div></article>
